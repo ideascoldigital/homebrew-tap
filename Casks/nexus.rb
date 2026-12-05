@@ -1,6 +1,6 @@
 cask "nexus" do
-  version "0.5.16"
-  sha256 "a1d12ee5ee0e736b900a034c6eb815ad727d27bb3367111a2f46aa8746e5a0e4"
+  version "0.5.17"
+  sha256 "92c38f42759eed6594ff950244310b4b11cc6ab53f153eefaec67c7963002ecb"
 
   url "https://github.com/ideascoldigital/nexus/releases/download/v#{version}/Nexus_#{version}_aarch64.dmg"
   name "Nexus"
